@@ -1,3 +1,16 @@
 h3{
-    text-decoration: underline;
+    background: #c9efd5;
+    padding: 5px;
+    margin-top: 40px;
+    font-size: 20px;
+    color: black;
+}
+
+
+.profile-pic {
+  position: absolute;  /* position relative to header */
+  top: 10px;           /* distance from top */
+  right: 10px;         /* distance from right */
+  width: 80px;         /* adjust size */
+  height: auto;        /* maintain aspect ratio */
 }
